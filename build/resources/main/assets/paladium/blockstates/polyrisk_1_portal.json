@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "paladium:block/polyrisk_1_portal_ew"
+    },
+    "axis=x": {
+      "model": "paladium:block/polyrisk_1_portal_ns"
+    }
+  }
+}

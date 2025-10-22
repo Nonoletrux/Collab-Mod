@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "paladium:paladiumingot"
+  },
+  "result": {
+    "id": "paladium:paladiumarmor_chestplate",
+    "count": 1
+  }
+}

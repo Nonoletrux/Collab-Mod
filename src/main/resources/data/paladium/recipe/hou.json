@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "b ",
+    "b "
+  ],
+  "key": {
+    "a": "paladium:paladiumingot",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "paladium:paladium_hoe",
+    "count": 1
+  }
+}

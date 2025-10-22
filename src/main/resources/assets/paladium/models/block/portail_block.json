@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "paladium:block/portail",
+    "up": "paladium:block/portail",
+    "north": "paladium:block/portail",
+    "east": "paladium:block/portail",
+    "south": "paladium:block/portail",
+    "west": "paladium:block/portail",
+    "particle": "paladium:block/portail"
+  },
+  "render_type": "solid"
+}

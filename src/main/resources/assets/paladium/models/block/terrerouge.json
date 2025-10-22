@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "paladium:block/dessouterrerouge",
+    "up": "paladium:block/dessouterrerouge",
+    "north": "paladium:block/dessouterrerouge",
+    "east": "paladium:block/dessouterrerouge",
+    "south": "paladium:block/dessouterrerouge",
+    "west": "paladium:block/dessouterrerouge",
+    "particle": "paladium:block/dessouterrerouge"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,454 @@
+{
+  "mod_elements": [
+    {
+      "name": "PortailBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "portail_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/paladium/items/portail_block.json",
+          "src/main/resources/data/paladium/loot_table/blocks/portail_block.json",
+          "src/main/resources/assets/paladium/models/item/portail_block.json",
+          "src/main/resources/assets/paladium/models/block/portail_block.json",
+          "src/main/resources/assets/paladium/blockstates/portail_block.json",
+          "src/main/java/net/mcreator/paladium/block/PortailBlockBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Paladiumingot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paladiumingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/paladium/items/paladiumingot.json",
+          "src/main/java/net/mcreator/paladium/item/PaladiumingotItem.java",
+          "src/main/resources/assets/paladium/models/item/paladiumingot.json"
+        ]
+      }
+    },
+    {
+      "name": "Portailblockcraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "portailblockcraft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/portailblockcraft.json"
+        ]
+      }
+    },
+    {
+      "name": "Paladiumarmor",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paladiumarmor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/paladium/items/paladiumarmor_chestplate.json",
+          "src/main/resources/assets/paladium/models/item/paladiumarmor_helmet.json",
+          "src/main/resources/assets/paladium/models/item/paladiumarmor_boots.json",
+          "src/main/resources/assets/paladium/models/item/paladiumarmor_leggings.json",
+          "src/main/resources/assets/paladium/items/paladiumarmor_boots.json",
+          "src/main/resources/assets/paladium/equipment/paladiumarmor.json",
+          "src/main/resources/assets/paladium/items/paladiumarmor_leggings.json",
+          "src/main/resources/assets/paladium/models/item/paladiumarmor_chestplate.json",
+          "src/main/resources/assets/paladium/items/paladiumarmor_helmet.json",
+          "src/main/java/net/mcreator/paladium/item/PaladiumarmorItem.java"
+        ]
+      }
+    },
+    {
+      "name": "PaladimSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paladim_sword",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/paladium/item/PaladimSwordItem.java",
+          "src/main/resources/assets/paladium/models/item/paladim_sword.json",
+          "src/main/resources/assets/paladium/items/paladim_sword.json"
+        ]
+      }
+    },
+    {
+      "name": "PaladiumAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paladium_axe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/paladium/item/PaladiumAxeItem.java",
+          "src/main/resources/assets/paladium/models/item/paladium_axe.json",
+          "src/main/resources/assets/paladium/items/paladium_axe.json"
+        ]
+      }
+    },
+    {
+      "name": "Casque",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "casque",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/casque.json"
+        ]
+      }
+    },
+    {
+      "name": "Casque1",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "casque_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/casque_1.json"
+        ]
+      }
+    },
+    {
+      "name": "Plastron",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plastron",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/plastron.json"
+        ]
+      }
+    },
+    {
+      "name": "Jambiere",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "jambiere",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/jambiere.json"
+        ]
+      }
+    },
+    {
+      "name": "Botte",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "botte",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/botte.json"
+        ]
+      }
+    },
+    {
+      "name": "Bottes",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bottes",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/bottes.json"
+        ]
+      }
+    },
+    {
+      "name": "Eppe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eppe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/eppe.json"
+        ]
+      }
+    },
+    {
+      "name": "Hache",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hache",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/hache.json"
+        ]
+      }
+    },
+    {
+      "name": "Haches",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "haches",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/haches.json"
+        ]
+      }
+    },
+    {
+      "name": "PaladiumPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paladium_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/paladium/item/PaladiumPickaxeItem.java",
+          "src/main/resources/assets/paladium/models/item/paladium_pickaxe.json",
+          "src/main/resources/assets/paladium/items/paladium_pickaxe.json"
+        ]
+      }
+    },
+    {
+      "name": "PaladiumShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paladium_shovel",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/paladium/item/PaladiumShovelItem.java",
+          "src/main/resources/assets/paladium/items/paladium_shovel.json",
+          "src/main/resources/assets/paladium/models/item/paladium_shovel.json"
+        ]
+      }
+    },
+    {
+      "name": "PaladiumHoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paladium_hoe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/paladium/item/PaladiumHoeItem.java",
+          "src/main/resources/assets/paladium/models/item/paladium_hoe.json",
+          "src/main/resources/assets/paladium/items/paladium_hoe.json"
+        ]
+      }
+    },
+    {
+      "name": "Pioche",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pioche",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/pioche.json"
+        ]
+      }
+    },
+    {
+      "name": "Pelle",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pelle",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/pelle.json"
+        ]
+      }
+    },
+    {
+      "name": "Ou",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ou",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/ou.json"
+        ]
+      }
+    },
+    {
+      "name": "Hou",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hou",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/recipe/hou.json"
+        ]
+      }
+    },
+    {
+      "name": "Polyrisk",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "polyrisk",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Plaine",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plaine",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/paladium/worldgen/biome/plaine.json",
+          "src/main/resources/data/paladium/worldgen/placed_feature/plaine_tree.json",
+          "src/main/resources/data/paladium/worldgen/configured_feature/plaine_tree.json"
+        ]
+      }
+    },
+    {
+      "name": "PaladiumBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paladium_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/paladium/models/item/paladium_block.json",
+          "src/main/resources/data/paladium/loot_table/blocks/paladium_block.json",
+          "src/main/resources/assets/paladium/blockstates/paladium_block.json",
+          "src/main/resources/assets/paladium/models/block/paladium_block.json",
+          "src/main/java/net/mcreator/paladium/block/PaladiumBlockBlock.java",
+          "src/main/resources/assets/paladium/items/paladium_block.json"
+        ]
+      }
+    },
+    {
+      "name": "Polyrisk1",
+      "type": "dimension",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "polyrisk_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/paladium/world/teleporter/Polyrisk1PortalShape.java",
+          "src/main/java/net/mcreator/paladium/block/Polyrisk1PortalBlock.java",
+          "src/main/resources/assets/paladium/blockstates/polyrisk_1_portal.json",
+          "src/main/resources/assets/paladium/models/block/polyrisk_1_portal_ns.json",
+          "src/main/java/net/mcreator/paladium/world/dimension/Polyrisk1Dimension.java",
+          "src/main/java/net/mcreator/paladium/world/teleporter/Polyrisk1Teleporter.java",
+          "src/main/java/net/mcreator/paladium/item/Polyrisk1Item.java",
+          "src/main/resources/data/paladium/dimension/polyrisk_1.json",
+          "src/main/resources/assets/paladium/models/block/polyrisk_1_portal_ew.json",
+          "src/main/resources/data/paladium/dimension_type/polyrisk_1.json",
+          "src/main/resources/assets/paladium/models/item/polyrisk_1.json",
+          "src/main/resources/assets/paladium/items/polyrisk_1.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:PortailBlock"
+    ],
+    "ITEMS:minecraft:head_armor": [
+      "~CUSTOM:Paladiumarmor.helmet"
+    ],
+    "ITEMS:minecraft:chest_armor": [
+      "~CUSTOM:Paladiumarmor.body"
+    ],
+    "ITEMS:minecraft:leg_armor": [
+      "~CUSTOM:Paladiumarmor.legs"
+    ],
+    "ITEMS:minecraft:foot_armor": [
+      "~CUSTOM:Paladiumarmor.boots"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~CUSTOM:PaladimSword"
+    ],
+    "ITEMS:minecraft:axes": [
+      "~CUSTOM:PaladiumAxe"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:PaladiumPickaxe"
+    ],
+    "ITEMS:minecraft:shovels": [
+      "~CUSTOM:PaladiumShovel"
+    ],
+    "ITEMS:minecraft:hoes": [
+      "~CUSTOM:PaladiumHoe"
+    ],
+    "BIOMES:minecraft:has_structure/village_plains": [
+      "~CUSTOM:Plaine"
+    ],
+    "BLOCKS:minecraft:overworld_carver_replaceables": [
+      "~Blocks.CRACKED_NETHER_BRICKS",
+      "~Blocks.NETHER_BRICK",
+      "~Blocks.NETHERRACK"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.paladium.portail_block": "Polyrisk Portail",
+      "item.paladium.paladiumingot": "Paladium ingot",
+      "item.paladium.paladiumarmor_helmet": "Paladium Helmet",
+      "item.paladium.paladiumarmor_leggings": "Paladium Leggings",
+      "item.paladium.paladiumarmor_boots": "Paladium Boots",
+      "item.paladium.paladiumarmor_chestplate": "Paladium Chestplate",
+      "item.paladium.paladim_sword": "Paladim Sword",
+      "item.paladium.paladium_axe": "Paladium Axe",
+      "item.paladium.paladium_pickaxe": "Paladium Pickaxe",
+      "item.paladium.paladium_shovel": "Paladium Shovel",
+      "item.paladium.paladium_hoe": "Paladium Hoe",
+      "item_group.paladium.polyrisk": "Polyrisk",
+      "biome.paladium.plaine": "Plaine",
+      "item.paladium.paladium_block": "Paladium Block",
+      "item.paladium.polyrisk_1": "Diamond Bircket"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/paladium/PaladiumMod.java",
+      "src/main/java/net/mcreator/paladium/init/PaladiumModTabs.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/paladium.mixins.json",
+      "src/main/java/net/mcreator/paladium/mixin/NoiseGeneratorSettingsMixin.java",
+      "src/main/java/net/mcreator/paladium/init/PaladiumModBiomes.java",
+      "src/main/java/net/mcreator/paladium/init/PaladiumModBlocks.java",
+      "src/main/java/net/mcreator/paladium/init/PaladiumModItems.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "paladium",
+    "modName": "Paladium",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.4",
+    "modElementsPackage": "net.mcreator.paladium"
+  },
+  "mcreatorVersion": 202500228610
+}

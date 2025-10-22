@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:crying_obsidian",
+    "b": "minecraft:dragon_egg"
+  },
+  "result": {
+    "id": "paladium:portail_block",
+    "count": 1
+  }
+}

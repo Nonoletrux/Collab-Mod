@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "paladium:paladiumarmor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "paladium:paladiumarmor"
+      }
+    ]
+  }
+}
